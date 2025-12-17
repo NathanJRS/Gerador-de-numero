@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    font-family: 'poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: gray;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: #343439;
+    padding: 30px 40px;
+    min-width: 470px;
+    color: #efefef;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.75);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    display: flex;
+    padding: 20px 0px;
+    gap: 50px;
+} 
+
+.input-field {
+    display: flex;
+    flex-direction: column;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.input-field input {
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #7336ff;
+    border-radius: 2px;
+    padding: 5px;
+    font-size: 18px;
+    color: #efefef;
+}
+
+.input-field input:focus {
+    outline: none;
+    border-bottom: 3px solid #7336ff;
+}
+
+#gerar {
+    background-color: #7336ff;
+    width: 100%;
+    border: none;
+    border-radius: 4px;
+    padding: 12px 20px;
+    margin: 20px 0px;
+    color: #efefef;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#result {
+    font-size: 50px;
+    font-weight: 5  00;
+}
+
+
+
